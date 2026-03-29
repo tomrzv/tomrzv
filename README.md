@@ -1,4 +1,4 @@
-## 👋 Hey, I'm Aleksei
+## 👋 Hey, I'm Alex
 
 I like building fast, testing ideas, and learning from real users.  
 No overthinking — just ship, iterate, repeat.
